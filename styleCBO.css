@@ -1,0 +1,293 @@
+/* =========================================
+    VARIÁVEIS DE IDENTIDADE VISUAL (CBO)
+========================================= */
+:root {
+    --azul-fundo: #09121e;
+    --azul-card: #101e33;
+    --azul-borda: #1e3352;
+    --dourado-principal: #d4af37;
+    --dourado-claro: #ebd07a;
+    --texto-claro: #f8fafc;
+    --texto-suave: #cbd5e1;
+    --verde-whatsapp: #25d366;
+    --verde-whatsapp-hover: #1ebe5d;
+}
+
+/* =========================================
+    RESET E ESTILOS GERAIS
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--azul-fundo);
+    color: var(--texto-claro);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* =========================================
+    1. SEÇÃO HERO
+=========================================== */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 64px 0;  background-image: radial-gradient(circle at top center, rgba(22, 41, 69,0.7) 0%, rgba(9, 18, 30, 0.7) 75%), 
+    url(../Funeraria_CBO/img/coroa.jpg);
+    background-repeat: no-repeat;
+    background-attachment: inherit;
+    background-position: 50% 45%;
+    background-size: cover;
+    /*background: radial-gradient(circle at top center, #162945 0%, var(--azul-fundo) 75%);*/
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    position: relative;
+}
+
+.hero-conteudo {
+    max-width: 720px;
+    margin: 0 auto;
+  
+}
+
+/* Emblema / Logo Superior */
+.marca-emblema {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.icone-pomba {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 12px;
+    color: var(--dourado-principal);
+}
+
+.subtitulo-marca {
+    font-size: 0.85rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-bottom: 4px;
+}
+
+.titulo-marca {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.8rem, 6vw, 4.2rem);
+    font-weight: 700;
+    color: var(--dourado-principal);
+    line-height: 1;
+    letter-spacing: 3px;
+}
+
+.selo-24h {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 6px 18px;
+    border: 1px solid var(--dourado-principal);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--dourado-claro);
+    background-color: rgba(212, 175, 55, 0.08);
+}
+
+.hero-descricao {
+    font-size: 1.15rem;
+    color: var(--texto-suave);
+    margin: 28px auto 36px;
+    font-weight: 300;
+}
+
+/* Botão Principal WhatsApp */
+.botao-whatsapp {
+    display: flexbox;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: var(--verde-whatsapp);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 16px 32px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+}
+
+.botao-whatsapp:hover {
+    background-color: var(--verde-whatsapp-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35);
+}
+
+.botao-whatsapp svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+/* =========================================
+    2. SEÇÃO FRASE E COMO PODEMOS AJUDAR
+=========================================== */
+.secao-apoio {
+    padding: 80px 0;
+    background-color: var(--azul-fundo);
+}
+
+.bloco-frase {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 60px;
+    padding: 36px 24px;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.frase-destaque {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+    color: var(--dourado-claro);
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.frase-subtexto {
+    margin-top: 16px;
+    color: var(--texto-suave);
+    font-size: 1rem;
+}
+
+.titulo-secao {
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--texto-claro);
+    margin-bottom: 36px;
+}
+
+.grade-ajuda {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.cartao-ajuda {
+    background-color: var(--azul-card);
+    border: 1px solid var(--azul-borda);
+    border-radius: 12px;
+    padding: 32px 24px;
+    transition: border-color 0.3s ease;
+}
+
+.cartao-ajuda:hover {
+    border-color: var(--dourado-principal);
+}
+
+.cartao-icone {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: rgba(212, 175, 55, 0.12);
+    color: var(--dourado-principal);
+    margin-bottom: 20px;
+}
+
+.cartao-ajuda h3 {
+    font-size: 1.15rem;
+    color: var(--dourado-claro);
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.cartao-ajuda p {
+    font-size: 0.95rem;
+    color: var(--texto-suave);
+}
+
+/* =========================================
+    3. FOOTER
+=========================================== */
+.rodape {
+    background-color: #060c14;
+    border-top: 1px solid var(--azul-borda);
+    padding: 40px 0 90px;
+    /* Espaço extra embaixo para não cobrir pelo botão flutuante no mobile */
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+}
+
+.rodape-marca {
+    font-family: 'Cinzel', serif;
+    color: var(--dourado-principal);
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.rodape-info {
+    margin-bottom: 16px;
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.rodape-copy {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/* =========================================
+    BOTÃO FLUTUANTE DIRETO PARA WHATSAPP
+=========================================== */
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--verde-whatsapp);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+    z-index: 999;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-flutuante:hover {
+    background-color: var(--verde-whatsapp-hover);
+    transform: scale(1.08);
+}
+
+.whatsapp-flutuante svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
