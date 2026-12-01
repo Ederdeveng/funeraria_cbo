@@ -51,7 +51,7 @@ body {
     justify-content: center;
     text-align: center;
     padding: 64px 0;  
-    background-image: radial-gradient(circle at top center, rgba(22, 41, 69,0.7) 0%, rgba(9, 18, 30, 0.7) 75%), 
+    background-image: radial-gradient(circle at top center, rgba(22, 41, 69, 0.8) 0%, rgba(9, 18, 30, 0.2) 75%), 
      url(./img/coroa.jpg);
     background-repeat: no-repeat;
     background-position: 50% 45%;
