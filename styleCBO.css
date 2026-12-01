@@ -50,10 +50,10 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 64px 0;  background-image: radial-gradient(circle at top center, rgba(22, 41, 69,0.7) 0%, rgba(9, 18, 30, 0.7) 75%), 
-    url(../Funeraria_CBO/img/coroa.jpg);
+    padding: 64px 0;  
+    background-image: radial-gradient(circle at top center, rgba(22, 41, 69,0.7) 0%, rgba(9, 18, 30, 0.7) 75%), 
+     url(./img/coroa.jpg);
     background-repeat: no-repeat;
-    background-attachment: inherit;
     background-position: 50% 45%;
     background-size: cover;
     /*background: radial-gradient(circle at top center, #162945 0%, var(--azul-fundo) 75%);*/
@@ -121,7 +121,7 @@ body {
 
 /* Botão Principal WhatsApp */
 .botao-whatsapp {
-    display: flexbox;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
